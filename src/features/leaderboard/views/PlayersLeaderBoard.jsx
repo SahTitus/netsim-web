@@ -4,11 +4,11 @@ import { Trophy, Medal, Award } from "lucide-react";
 import { FaCrown, FaMedal } from "react-icons/fa";
 import { Loader } from "../../../components/common/Loader";
 import { Alert } from "../../../components/common/Alert";
-import { DataTable } from "../../../components/Table";
-import { LeaderBoardStats } from "../components/LeaderBoardStats";
 import { fetchScores } from "../../game-simulation/store/score.slice";
 import { Button } from "../../../components";
 import { useNavigate } from "react-router-dom";
+import { DataTable } from "../../../components/Table";
+import { LeaderBoardStats } from "../components/LeaderBoardStats";
 
 export const PlayersLeaderboard = () => {
   const dispatch = useDispatch();

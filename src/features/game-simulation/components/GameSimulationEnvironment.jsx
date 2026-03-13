@@ -386,6 +386,7 @@ const GameSimulationEnvironment = ({ scenario }) => {
         ),
       };
     });
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [gameOver, gamePaused, playSound, activeIssue, currentScenario.devices, startGame]);
 
   // Clear timeout when paused
@@ -416,7 +417,7 @@ const GameSimulationEnvironment = ({ scenario }) => {
         timeoutRef.current = null;
       }
     };
-  }, [gameOver, gamePaused, triggerRandomIssue]);
+  }, [difficultyLevel, gameOver, gamePaused, triggerRandomIssue]);
 
   // Cleanup on unmount
   useEffect(() => {

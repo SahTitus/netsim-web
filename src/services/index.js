@@ -22,6 +22,5 @@ try {
 	}
 } catch (err) {
 	// localStorage might be unavailable in some environments (SSR). Ignore errors.
-	// eslint-disable-next-line no-console
 	console.warn("Could not seed devices localStorage:", err);
 }

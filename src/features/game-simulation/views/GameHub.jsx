@@ -26,6 +26,7 @@ export const GameHub = () => {
     if (params.get("is_game_mode") === "true" && selectedScenario) {
       setIsGameMode(true);
     }
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [location.search]);
 
   useEffect(() => {

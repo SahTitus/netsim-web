@@ -4,7 +4,7 @@ import { SiTicktick } from "react-icons/si";
 import { GoStack } from "react-icons/go";
 
 //  Stat card 
-const StatCard = ({ icon: Icon, iconClass, label, value }) => (
+const StatCard = ({ iconClass, label, value }) => (
   <div className="flex dark:bg-network-surface border dark:border-gray-600 p-4 rounded items-center">
     <Icon size={24} className={`${iconClass} mr-2`} />
     <p className="dark:text-network-light font-bold text-nowrap">

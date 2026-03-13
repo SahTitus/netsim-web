@@ -1,12 +1,12 @@
 import { useEffect, useState } from "react";
+import { useNavigate } from "react-router-dom";
 import { useDispatch, useSelector } from "react-redux";
 import { Trophy, Medal } from "lucide-react";
-import { Loader } from "../../../components/common/Loader";
 import { Alert } from "../../../components/common/Alert";
 import { DataTable } from "../../../components/Table";
-import { fetchScores } from "../../game-simulation/store/score.slice";
 import { Button } from "../../../components/common";
-import { useNavigate } from "react-router-dom";
+import { Loader } from "../../../components/common/Loader";
+import { fetchScores } from "../../game-simulation/store/score.slice";
 import { fetchScenarios, setSelectedScenario } from "../../scenario-management/store/scenario.slice";
 
 export const Leaderboard = () => {

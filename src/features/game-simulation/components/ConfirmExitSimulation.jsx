@@ -4,7 +4,6 @@ import { useCompleteNavigationGuard } from "../hooks/useCompleteNavigationGuard"
 const ConfirmExitSimulation = ({
   gameOver,
   score,
-  activeIssue,
   timeoutRef,
   scoreService,
   startGame

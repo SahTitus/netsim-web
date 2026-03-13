@@ -1,5 +1,5 @@
 import { Eye, Edit, Trash2 } from "lucide-react"
-import { Button } from "./common"
+import { Button } from "./common";
 
 export const DataTable = ({
   data = [],

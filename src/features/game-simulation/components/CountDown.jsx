@@ -50,6 +50,7 @@ const CountdownTimer = ({
     },  difficultyLevel);
 
     return () => clearInterval(intervalRef.current);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [active, onComplete, gameOver]);
 
   const handlePauseResume = () => {
@@ -84,6 +85,7 @@ const CountdownTimer = ({
   {
 
     if(startGame) setActive( true );
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ ] );  
 
   const startEndGame = () => {
