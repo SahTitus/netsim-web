@@ -19,7 +19,7 @@ export const ScenarioCard = ({ scenario, isAdmin, setDeleteConfirm, handleEditSc
                </span>
             </div>
             <p className="text-sm text-network-text-dark dark:text-network-text line-clamp-2">
-               {scenario.description || "No description provided"}
+               {scenario?.metadata?.description || "No description provided"}
             </p>
          </div>
 
